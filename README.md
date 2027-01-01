@@ -3,7 +3,7 @@
 
 <h1 align="center">你好，我是小鱼儿 🐟</h1>
 
-<p align="center">西华师范大学计算机学院 · 计算机科学与技术（师范）2026 级</p>
+<p align="center">西华师范大学计算机学院 · 计算机科学与技术 2026 级</p>
 
 <p align="center">
   <img alt="typing" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=A78BFA&width=640&height=45&lines=Hi%2C+I%27m+Xiaoyuer+%F0%9F%90%9F;Building+a+RISC-V+processor;%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF+%C2%B7+XCPC+%C2%B7+C%2FC%2B%2B;Keep+learning+%F0%9F%8C%B1" />
