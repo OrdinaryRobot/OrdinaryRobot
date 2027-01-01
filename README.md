@@ -75,6 +75,17 @@
 
 审美和体验不将就
 
+## 🎧 电子音乐
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/aphex-dark.svg" />
+    <img width="140" alt="Aphex Twin" src="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/aphex-light.svg" />
+  </picture>
+</p>
+
+<p align="center">Aphex Twin · IDM / Ambient Techno<br /><i>Selected Ambient Works 85–92 单曲循环中</i></p>
+
 ## 📫 找到我
 
 <p align="center">
