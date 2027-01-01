@@ -40,7 +40,7 @@
 
 `C` `C++` `Logisim` `Linux` `Git` `Antigravity` `Hugo` `VSCode` `CLion`
 
-<img alt="C, C++, Linux, Antigravity, VSCode, CLion" height="80" src="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/toolbox.svg" />
+<img alt="C, C++, Linux, Antigravity, VSCode, CLion" width="549" src="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/toolbox.svg" />
 
 ## 🚀 项目
 
