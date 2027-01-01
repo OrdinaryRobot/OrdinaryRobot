@@ -1,3 +1,7 @@
+<p align="center">
+  <b>中文</b> | <a href="README.en.md">English</a>
+</p>
+
 <!-- ===== 头图（自托管，深色 / 浅色各一套，由 GitHub 主题自动选择） ===== -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/header-dark.svg?v=3" />
