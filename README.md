@@ -1,12 +1,18 @@
-<!-- ===== 头图 ===== -->
-<img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=220&section=header&text=Xiaoyuer&fontSize=64&fontColor=ffffff&animation=twinkling&desc=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%20%2F%20%E5%BA%95%E5%B1%82%20%C2%B7%20%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF%20%C2%B7%20XCPC&descSize=22&descAlignY=78&fontAlignY=34" />
+<!-- ===== 头图（自托管，深色 / 浅色各一套，由 GitHub 主题自动选择） ===== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/header-dark.svg" />
+  <img width="100%" alt="Xiaoyuer" src="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/header-light.svg" />
+</picture>
 
 <h1 align="center">你好，我是小鱼儿 🐟</h1>
 
 <p align="center">西华师范大学计算机学院 · 计算机科学与技术 2026 级</p>
 
 <p align="center">
-  <img alt="typing" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=A78BFA&width=640&height=45&lines=Hi%2C+I%27m+Xiaoyuer+%F0%9F%90%9F;Building+a+RISC-V+processor;%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF+%C2%B7+XCPC+%C2%B7+C%2FC%2B%2B;Keep+learning+%F0%9F%8C%B1" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=A78BFA&width=640&height=45&lines=Hi%2C+I%27m+Xiaoyuer+%F0%9F%90%9F;Building+a+RISC-V+processor;%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF+%C2%B7+XCPC+%C2%B7+C%2FC%2B%2B;Keep+learning+%F0%9F%8C%B1" />
+    <img alt="typing" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=6D28D9&width=640&height=45&lines=Hi%2C+I%27m+Xiaoyuer+%F0%9F%90%9F;Building+a+RISC-V+processor;%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF+%C2%B7+XCPC+%C2%B7+C%2FC%2B%2B;Keep+learning+%F0%9F%8C%B1" />
+  </picture>
 </p>
 
 <p align="center">
@@ -31,6 +37,7 @@
 ```text
 大一  打地基：C/C++、数字逻辑、算法四关
 ```
+
 ## 🛠 工具箱
 
 `C` `C++` `Logisim` `Linux` `Git` `Antigravity` `Hugo` `VSCode` `CLion`
@@ -49,12 +56,18 @@
 ## 📊 GitHub 统计
 
 <p align="center">
-  <img alt="streak" src="https://streak-stats.demolab.com?user=OrdinaryRobot&theme=tokyonight&hide_border=true&border_radius=8&short_numbers=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=OrdinaryRobot&theme=tokyonight&hide_border=true&border_radius=8&short_numbers=true" />
+    <img alt="streak" src="https://streak-stats.demolab.com?user=OrdinaryRobot&theme=default&border_radius=8&short_numbers=true" />
+  </picture>
 </p>
 
 **近 30 天活跃度**
 
-<img width="100%" alt="activity" src="https://github-readme-activity-graph.vercel.app/graph?username=OrdinaryRobot&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=OrdinaryRobot&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" />
+  <img width="100%" alt="activity" src="https://github-readme-activity-graph.vercel.app/graph?username=OrdinaryRobot&theme=github-light&hide_border=true&area=true&bg_color=ffffff" />
+</picture>
 
 ## 📜 一点信条
 
@@ -64,9 +77,13 @@
 
 ## 📫 找到我
 
-- 博客：https://ordinaryrobot.github.io/Xiaoyuer-blog
-- GitHub：https://github.com/OrdinaryRobot
-- 
+<p align="center">
+  <a href="https://ordinaryrobot.github.io/Xiaoyuer-blog"><img alt="Blog" src="https://img.shields.io/badge/%F0%9F%93%9D%20%E5%8D%9A%E5%AE%A2-ordinaryrobot.github.io%2FXiaoyuer--blog-7c3aed?style=for-the-badge&logo=hugo&logoColor=white" /></a>
+  <a href="https://github.com/OrdinaryRobot"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-OrdinaryRobot-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 <!-- ===== 脚图 ===== -->
-<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0d1117&height=120&section=footer&animation=twinkling" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/footer-dark.svg" />
+  <img width="100%" alt="footer" src="https://cdn.jsdelivr.net/gh/OrdinaryRobot/OrdinaryRobot@main/footer-light.svg" />
+</picture>
