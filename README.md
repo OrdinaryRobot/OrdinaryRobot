@@ -23,19 +23,14 @@
 ## 🔭 我在做什么
 
 - **一生一芯**：正在 F 阶段预学习，Logisim 里搭数字电路、算晶体管面积。目标是亲手设计一颗 RISC-V 处理器，一路走到流片。
-- **算法竞赛**：XCPC 集训队成员，C++ 刷题中。短板 DFS/BFS、树、线性 DP，正在补。
-- **大创筹备**：基于 RISC-V 指令集的五级流水线处理器设计与差分测试验证——造芯、判卷、写对比报告。
-- **博客**：「小鱼儿」https://ordinaryrobot.github.io/Xiaoyuer-blog —— 记录学习、踩坑和阶段性复盘。
+- **算法竞赛**：XCPC 集训队成员，C++ 刷题中，正在学习算法。
+- **博客**：「小鱼儿」https://ordinaryrobot.github.io/Xiaoyuer-blog —— 记录学习和阶段性复盘。
 
 ## 🗺 路线图
 
 ```text
 大一  打地基：C/C++、数字逻辑、算法四关
-大二  一生一芯冲刺 + 大创结题 + 榜单赛
-大三  夏令营、系统能力大赛
-大四  推免，换一个平台继续造芯
 ```
-
 ## 🛠 工具箱
 
 `C` `C++` `Logisim` `Linux` `Git` `Antigravity` `Hugo` `VSCode` `CLion`
@@ -63,17 +58,15 @@
 
 ## 📜 一点信条
 
-- 不跟比自己差的比，看本校得过大奖的人做了什么。
-- 讲不清的代码不进项目；AI 写的也要逐行验收。
-- 指标宁可低报后超额完成，不要高报后中期翻车。
-- 学有所成后，积极帮助学弟学妹。
+事实和口径必须较真，不接受想当然
+
+审美和体验不将就
 
 ## 📫 找到我
 
 - 博客：https://ordinaryrobot.github.io/Xiaoyuer-blog
 - GitHub：https://github.com/OrdinaryRobot
-
-<p align="center"><i>这个主页由我的 AI 助手「恰宝」根据它对我的记忆起草，我审过之后挂上来的。</i></p>
+- 
 
 <!-- ===== 脚图 ===== -->
 <img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0d1117&height=120&section=footer&animation=twinkling" />
